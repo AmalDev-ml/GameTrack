@@ -1,0 +1,6 @@
+{
+  "$schema": "https://assets.requestly.com/local/v1.9.0/body.json",
+  "contentType": "raw",
+  "raw": "{\n\"name\":\"amal\",\n\"password\":\"asdf\",\n\"email\":\"amaldevgamil.com\"\n}",
+  "rawContentType": "application/json"
+}
